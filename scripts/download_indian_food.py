@@ -57,7 +57,10 @@ def clean_and_standardize(base_dir, food):
 
 def main():
     classes = ['biryani', 'dosa', 'idli', 'samosa', 'chapati']
-    base_dir = './data/indian_food'
+    
+    # Calculate path relative to project root
+    PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    base_dir = os.path.join(PROJECT_ROOT, 'backend', 'data', 'indian_food')
     
     keywords_map = {
         'biryani': ['biryani indian food', 'chicken biryani plate'],

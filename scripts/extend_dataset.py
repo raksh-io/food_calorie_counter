@@ -57,7 +57,10 @@ def clean_and_standardize(base_dir, food):
 def main():
     # Only target the new classes to extend the dataset
     new_classes = ['samosa', 'paneer_butter_masala', 'poha', 'gulab_jamun']
-    base_dir = './data/indian_food'
+    
+    # Calculate path relative to project root
+    PROJECT_ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+    base_dir = os.path.join(PROJECT_ROOT, 'backend', 'data', 'indian_food')
     
     keywords_map = {
         'samosa': ['samosa indian snack', 'spicy vegetable samosa', 'punjabi samosa appetizer', 'homemade samosa plate'],
