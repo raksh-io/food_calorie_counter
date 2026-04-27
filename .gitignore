@@ -44,3 +44,16 @@ backend/uploads/*
 .idea/
 *.swp
 *.swo
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*.local
+*.secret
+*.key
+credentials.json
+secrets.json
+
+# Local venv (general)
+venv/
+.venv/
